@@ -390,6 +390,7 @@ a {
 
 table {
     width: 100%;
+    height: 100%;
     border-collapse: collapse;
 }
 
@@ -608,7 +609,7 @@ tr:hover td {
     display: flex;
     flex-wrap: wrap;
     gap: 3rem;
-    align-items: flex-start;
+    align-items: stretch;
 }
 
 .specs-image {
